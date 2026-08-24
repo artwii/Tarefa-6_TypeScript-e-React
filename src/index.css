@@ -1,0 +1,15 @@
+@import "tailwindcss";
+
+* {
+    box-sizing: border-box;
+}
+
+html {
+    display: flex;
+    justify-content: center;
+    background-color: #ebf5ef;
+}
+
+:root {
+    width: 100%;
+}
